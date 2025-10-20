@@ -1,0 +1,11 @@
+{
+  // Auto save files after a short delay (in milliseconds). Values: "off", "afterDelay", "onFocusChange", "onWindowChange"
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 500,
+
+  // Format on save can be helpful but make sure you have a formatter extension if needed.
+  "editor.formatOnSave": false,
+
+  // Enable hot exit so unsaved files aren't lost on close.
+  "files.hotExit": "onExitAndWindowClose"
+}
